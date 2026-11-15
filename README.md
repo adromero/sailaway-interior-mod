@@ -52,6 +52,9 @@ Download one of the installers from the [releases page](../../releases/latest):
 | `…-Lite-Setup.exe` | ~90 MB | The mod only. Run the Full installer later to add the extras. |
 | `…-Lite.zip` | ~90 MB | The mod only, for installing by hand: unzip and run `Install.cmd`. |
 
+> **Not for Steam betas.** The mod works with the current release of Sailaway III only. If you
+> have joined a beta (Steam → Properties → Betas), switch back to *None* before installing.
+
 1. Close the game.
 2. Run the installer. It finds Sailaway III through Steam, installs
    [MelonLoader](https://github.com/LavaGang/MelonLoader) 0.7.3 if you don't have it,
@@ -85,7 +88,9 @@ Your pictures, the radio voices and everything else stay on your PC.
 
 ## Requirements
 
-- Sailaway III on Steam (Windows).
+- Sailaway III on Steam (Windows), **the current release, not a beta branch**. Betas change
+  the game's code, and on one the mod can't find what it needs and switches itself off. To
+  check: Steam → right-click Sailaway III → Properties → Betas should say *None*.
 - For VR: a headset through SteamVR / Steam Link or Virtual Desktop, and the game
   started with `-force-d3d11`. Experimental.
 
