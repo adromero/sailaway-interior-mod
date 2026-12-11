@@ -1,46 +1,70 @@
 # Sailaway III – Walkable Interior Mod
 
-A fan-made mod for **Sailaway III** that lets you go below decks into a furnished
-cabin and live aboard: cook what you catch, read the instruments on a tablet,
-let a wind-vane gear steer, and make the boat your own.
+A fan-made mod for **Sailaway III** that lets you go below decks and live aboard: walk a
+furnished interior, cook what you catch, sleep, keep the log, read the instruments on a
+tablet, sail among ships on the AIS, let a wind-vane gear steer, and share the boat with a
+companion.
 
 > Not affiliated with or endorsed by the makers of Sailaway. Use at your own risk.
-> The interior is built for the **Sailaway Cruiser 38**; on other boats most of
-> the mod (tablet, fishing, quests) still works, but there is no cabin to walk into.
 
 **[Download the latest release →](../../releases/latest)**
 
-![Below decks](images/help-companionway.png)
+![The Hallberg-Rassy 69's saloon](images/hr69-saloon.jpg)
+
+## Two boats
+
+- **The Sailaway Cruiser 38** gets a walkable, furnished cabin: saloon, galley, nav desk,
+  heads and V-berth, and a dressed cockpit.
+- **The Hallberg-Rassy 69** gets a whole interior of her own: saloon and galley, the nav
+  station with a working VHF and DC switch panel, the owner's cabin aft, a head with a
+  shower, a utility room, two forward cabins and the V-berth. Her doors, drawers, lockers
+  and hatches open. On deck she has laid teak, a hard top with a bimini and a storm
+  enclosure, solar panels, a hydro generator and jacklines. The HR 69 is an optional part
+  of the install; leave it out if you don't sail her.
+
+On any other boat the rest of the mod (the tablet, living aboard, fishing, quests, ships)
+still works, but there is no interior to walk into. The tablet greys out what the boat
+you're on doesn't have and says which boat does.
+
+| | |
+|---|---|
+| ![HR 69 galley](images/hr69-galley.jpg) | ![HR 69 saloon looking aft](images/hr69-saloon-aft.jpg) |
+| ![The HR 69 alongside](images/hr69-alongside.jpg) | ![Cruiser 38: below decks](images/help-companionway.png) |
 
 ## What it adds
 
-- **A walkable, furnished interior** — saloon, galley, nav desk, heads and V-berth,
-  with lamps, screens, pictures, books and the clutter of a boat that is lived on.
-  Below decks the view rides with the boat, and spray and rain stay outside.
-- **A tablet** you carry round the boat: chart and instruments, the VHF, harbour jobs,
-  fishing, a web browser on the cabin screens, settings, and a Help app that explains
-  everything.
+- **Living aboard:** hunger and thirst, sleep, baking bread, stores and restocking
+  ashore, power and water, the ship's log and passage stats. On the HR 69 also a hot
+  shower, the kettle, a herb pot, oilskins, rain into the tank, the bilge hand
+  pump, and securing things for sea.
+- **A companion** (Ada, or Ben) to talk to on any boat, through a language model that
+  runs on your own PC ([Ollama](https://ollama.com)). On the HR 69 they come aboard in
+  person: they walk the boat, sit, cook, bring you a coffee and keep the watch while you
+  sleep.
+- **Ships and AIS:** traffic as busy as the real sea about you, day and night lights,
+  and a CPA alarm.
+- **A tablet** you carry round the boat: chart and instruments, the VHF, the forecast,
+  music and internet radio, harbour jobs, fishing, settings, and a Help app that
+  explains everything.
 - **Fishing with a real rod** on the stern: troll a lure, crank a fish in with the
   scroll wheel, land it flapping in the cockpit.
-- **A working galley** — pan on the gimballed stove, gas flames, each side browning on
-  its own, flip it, plate it, eat it. A stocked icebox keeps the catch.
-- **A Hydrovane wind-vane self-steering gear** on the transom that actually steers by
-  the wind (never better than the game's autopilot; locked in "All manual" races).
-- **Your own pictures** in the cabin's frames, from your Pictures folder.
-- **Sit** on the cockpit cushions and the settee, look through the binoculars, launch
-  the drone from the coachroof.
-- **Cargo, fishing and VHF-radio quests**, with optional spoken radio calls generated
+- **A working galley:** pan on the gimballed stove, gas flames, each side browning on
+  its own, flip it, plate it, eat it. The icebox keeps the catch.
+- **A Hydrovane wind-vane self-steering gear** on the transom that steers by the wind
+  (never better than the game's autopilot).
+- **Cargo, fishing and VHF-radio quests,** with optional spoken radio calls generated
   on your PC.
+- **Your own pictures** in the cabin's frames, from your Pictures folder.
+- **Sit** on the cushions and settees, look through the binoculars, launch the drone.
 - **VR** (experimental, off unless you switch it on).
 
 | | |
 |---|---|
-| ![Galley](images/help-galley.png) | ![Icebox](images/help-icebox.png) |
-| ![Fishing rod](images/help-fishing.png) | ![Hydrovane](images/help-hydrovane.png) |
-| ![Cockpit](images/help-cockpit.png) | ![Your pictures](images/help-pictures.png) |
-| ![Screens](images/help-screens.png) | ![The tablet](images/help-tablet.png) |
+| ![Galley](images/help-galley.png) | ![Fishing rod](images/help-fishing.png) |
+| ![Hydrovane](images/help-hydrovane.png) | ![The tablet](images/help-tablet.png) |
 
-*Some pictures are renders of the mod's models rather than in-game screenshots.*
+*The Cruiser 38 pictures are partly renders of the mod's models; the HR 69 pictures are
+in-game screenshots.*
 
 ## Install
 
@@ -48,9 +72,12 @@ Download one of the installers from the [releases page](../../releases/latest):
 
 | File | Size | What's in it |
 |---|---|---|
-| `…-Full-Setup.exe` | ~540 MB | Everything: the mod, spoken radio voices, the in-cabin web browser and the screen mirror. You choose which optional parts to install. |
-| `…-Lite-Setup.exe` | ~90 MB | The mod only. Run the Full installer later to add the extras. |
-| `…-Lite.zip` | ~90 MB | The mod only, for installing by hand: unzip and run `Install.cmd`. |
+| `…-Full-Setup.exe` | ~1 GB | Everything: the mod, the HR 69 interior, spoken radio voices, the in-cabin web browser and the screen mirror. You choose which parts to install. |
+| `…-Lite-Setup.exe` | ~390 MB | The mod and the HR 69 interior (optional), without the voices and addons. |
+| `…-Lite-noHR69-Setup.exe` | ~110 MB | The mod only, for the Cruiser 38 and other boats. |
+
+Each installer is also on the release page as a `.zip`, for installing by hand: unzip and
+run `Install.cmd`.
 
 > **Not for Steam betas.** The mod works with the current release of Sailaway III only. If you
 > have joined a beta (Steam → Properties → Betas), switch back to *None* before installing.
@@ -81,16 +108,26 @@ The mod runs on your PC. The exceptions:
 
 - **Extra building footprints** (optional) downloads map tiles from Microsoft while you sail.
 - **The in-cabin web browser** (optional) loads the pages you open.
+- **The Forecast app** fetches a forecast from Open-Meteo for the boat's position,
+  rounded to about 6 nm. Its "online" switch turns it off.
+- **Internet radio** in the Music app plays the streams you choose.
+- **The companion** talks through Ollama on your own PC by default. If you point it at
+  another machine, what you say goes there.
 - **The Hydrovane in races:** the first time you engage it in a race, the mod posts
   one line in that race's chat saying you are sailing with it. Other racers see it.
 
-Your pictures, the radio voices and everything else stay on your PC.
+Your pictures, your music files, the radio voices, the ships and everything else stay on
+your PC.
 
 ## Requirements
 
 - Sailaway III on Steam (Windows), **the current release, not a beta branch**. Betas change
   the game's code, and on one the mod can't find what it needs and switches itself off. To
   check: Steam → right-click Sailaway III → Properties → Betas should say *None*.
+- For the HR 69 interior: the Hallberg-Rassy 69 in the game.
+- For the companion's talk: [Ollama](https://ollama.com) with a model (qwen3:8b by
+  default). The tablet's Companion app checks and says what is missing. Without it the
+  companion is quiet; everything else works.
 - For VR: a headset through SteamVR / Steam Link or Virtual Desktop, and the game
   started with `-force-d3d11`. Experimental.
 
@@ -99,15 +136,34 @@ Your pictures, the radio voices and everything else stay on your PC.
 Bundled, each under its own licence (texts are installed with them):
 
 - [MelonLoader](https://github.com/LavaGang/MelonLoader) — Apache-2.0
+- [Microsoft Rocketbox avatar library](https://github.com/microsoft/Microsoft-Rocketbox)
+  (the companions' bodies) — MIT
+- [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)
+  by Quaternius (the companions' movement) — CC0
+- [ambientCG](https://ambientcg.com) textures (the HR 69's wood, cloth and deck) — CC0
+- [NLayer](https://github.com/naudio/NLayer) and [NVorbis](https://github.com/NVorbis/NVorbis)
+  (music decoding) — MIT
+- [Natural Earth](https://www.naturalearthdata.com) coastlines (the nav station's
+  chartplotter) — public domain
+- World Bank [Global Shipping Traffic Density](https://datacatalog.worldbank.org/search/dataset/0037580)
+  (how busy the sea is) — CC BY 4.0; data from the IMF's World Seaborne Trade Monitoring
+  System (Cerdeiro, Komaromi, Liu and Saeed, 2020), summed into cells and scaled by us
+- DejaVu Sans fonts (the switch panel) — Bitstream Vera licence
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) v1.13.8 — Apache-2.0
 - [ONNX Runtime](https://github.com/microsoft/onnxruntime) — MIT
-- [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) voices — Apache-2.0
+- [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) v1.0 voices — Apache-2.0
+- [Piper](https://github.com/rhasspy/piper) voices (the radio's other languages) — CC0 and
+  CC BY 4.0
 - [espeak-ng](https://github.com/espeak-ng/espeak-ng) data — GPL-3.0-or-later;
   the corresponding source is at https://github.com/espeak-ng/espeak-ng
 - [Chromium Embedded Framework](https://bitbucket.org/chromiumembedded/cef) — BSD-style
 - [OpenXR loader](https://github.com/KhronosGroup/OpenXR-SDK-Source) 1.1.63 — Apache-2.0
+
+Used at play time, not bundled:
+
+- [Open-Meteo](https://open-meteo.com) forecasts — CC BY 4.0
 - [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints)
-  (downloaded at play time) — CDLA-Permissive-2.0
+  — CDLA-Permissive-2.0
 
 ## Feedback
 
