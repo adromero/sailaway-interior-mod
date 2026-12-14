@@ -98,9 +98,17 @@ want to be sure it is the file published here.
 bookmarks, TV channels, pictures, progress and settings are kept; anything new in
 the update appears in its default place.
 
-**Uninstalling:** double-click **Uninstall Sailaway Interior Mod.cmd** in the game
-folder. It keeps your own files for a later reinstall unless you run it with
-`-Purge`. MelonLoader stays (Steam's *Verify integrity of game files* removes it).
+**Uninstalling:** find *Sailaway III Walkable Interior Mod* in Windows' **Settings >
+Apps** and uninstall it, or double-click **Uninstall Sailaway Interior Mod.cmd** in
+the game folder. To open that folder, right-click Sailaway III in Steam and choose
+**Manage > Browse local files** (on a standard install it is
+`C:\Program Files (x86)\Steam\steamapps\common\Sailaway III`). Either way your own
+files are kept for a later reinstall. To remove those too (your cabin layout,
+progress, logbook, music folder, the companion's memory of your talks, and the mod's
+settings), double-click **Uninstall Sailaway Interior Mod (remove everything).cmd**
+beside it. Both ask first. MelonLoader stays (Steam's *Verify integrity of game
+files* removes it). Installs from before 0.89.1 have only the first file and no
+Settings entry; installing 0.89.1 over them adds both.
 
 ## What goes online
 
