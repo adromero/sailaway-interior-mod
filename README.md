@@ -16,11 +16,12 @@ companion.
 - **The Sailaway Cruiser 38** gets a walkable, furnished cabin: saloon, galley, nav desk,
   heads and V-berth, and a dressed cockpit.
 - **The Hallberg-Rassy 69** gets a whole interior of her own: saloon and galley, the nav
-  station with a working VHF and DC switch panel, the owner's cabin aft, a head with a
-  shower, a utility room, two forward cabins and the V-berth. Her doors, drawers, lockers
-  and hatches open. On deck she has laid teak, a hard top with a bimini and a storm
-  enclosure, solar panels, a hydro generator and jacklines. The HR 69 is an optional part
-  of the install; leave it out if you don't sail her.
+  station with a working VHF and DC switch panel, the owner's cabin aft, two heads, a
+  utility room, two forward cabins and the V-berth. Her doors, drawers, lockers and hatches
+  open, the cabins and heads have their own light switches, and the taps, toilets and shower
+  run. On deck she has laid teak, a hard top with a bimini and a storm enclosure, solar
+  panels, a hydro generator and jacklines. The HR 69 is an optional part of the install;
+  leave it out if you don't sail her.
 
 On any other boat the rest of the mod (the tablet, living aboard, fishing, quests, ships)
 still works, but there is no interior to walk into. The tablet greys out what the boat
@@ -37,6 +38,11 @@ you're on doesn't have and says which boat does.
   ashore, power and water, the ship's log and passage stats. On the HR 69 also a hot
   shower, the kettle, a herb pot, oilskins, rain into the tank, the bilge hand
   pump, and securing things for sea.
+- **Long crossings:** an evening radio net on the SSB, courtesy flags, milestones such as the
+  equator, a glowing wake on dark nights, an account of the time the game was closed, knots,
+  a sketchbook, and (if you switch it on) gear that wears and needs mending.
+- **Books:** ten old books of the sea and three new novels, to read in your hands or on the
+  tablet. Add your own EPUB or text files.
 - **A companion** (Ada, or Ben) to talk to on any boat, through a language model that
   runs on your own PC ([Ollama](https://ollama.com)). On the HR 69 they come aboard in
   person: they walk the boat, sit, cook, bring you a coffee and keep the watch while you
@@ -64,7 +70,7 @@ you're on doesn't have and says which boat does.
 | ![Hydrovane](images/help-hydrovane.png) | ![The tablet](images/help-tablet.png) |
 
 *The Cruiser 38 pictures are partly renders of the mod's models; the HR 69 pictures are
-in-game screenshots.*
+in-game screenshots from 0.89, before her interior was rebuilt in 0.90.0.*
 
 ## Install
 
@@ -72,18 +78,21 @@ Download one of the installers from the [releases page](../../releases/latest):
 
 | File | Size | What's in it |
 |---|---|---|
-| `…-Full-Setup.exe` | ~1 GB | Everything: the mod, the HR 69 interior, spoken radio voices, the in-cabin web browser and the screen mirror. You choose which parts to install. |
-| `…-Lite-Setup.exe` | ~390 MB | The mod and the HR 69 interior (optional), without the voices and addons. |
-| `…-Lite-noHR69-Setup.exe` | ~110 MB | The mod only, for the Cruiser 38 and other boats. |
+| `…-Full-Setup.exe` | ~1.1 GB | Everything: the mod, the HR 69 interior, spoken radio voices, the in-cabin web browser and the screen mirror. You choose which parts to install. |
+| `…-Lite-Setup.exe` | ~430 MB | The mod and the HR 69 interior (optional), without the voices and addons. |
+| `…-Lite-noHR69-Setup.exe` | ~130 MB | The mod only, for the Cruiser 38 and other boats. |
 
 Each installer is also on the release page as a `.zip`, for installing by hand: unzip and
 run `Install.cmd`.
 
-> **Not for Steam betas.** The mod works with the current release of Sailaway III only. If you
-> have joined a beta (Steam → Properties → Betas), switch back to *None* before installing.
+> **For Sailaway 1.39 or newer, and not for Steam betas.** Version 0.90.0 needs the 1.39 update
+> of 29 December 2026, and 0.89.1 and older stop working on it.
+> If you have joined a beta (Steam → Properties → Betas), switch back to *None* before
+> installing.
 
 1. Close the game.
-2. Run the installer. It finds Sailaway III through Steam, installs
+2. Run the installer. It finds Sailaway III (the Steam version, or the standalone download
+   from sailaway.world), installs
    [MelonLoader](https://github.com/LavaGang/MelonLoader) 0.7.3 if you don't have it,
    copies the mod, and asks you to start the game once so MelonLoader can finish
    setting up.
@@ -129,7 +138,8 @@ your PC.
 
 ## Requirements
 
-- Sailaway III on Steam (Windows), **the current release, not a beta branch**. Betas change
+- Sailaway III for Windows, **version 1.39 or newer, not a beta branch**, from Steam. The
+  standalone version should work too, but nobody has tried it yet. Betas change
   the game's code, and on one the mod can't find what it needs and switches itself off. To
   check: Steam → right-click Sailaway III → Properties → Betas should say *None*.
 - For the HR 69 interior: the Hallberg-Rassy 69 in the game.
