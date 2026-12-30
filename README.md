@@ -85,8 +85,8 @@ Download one of the installers from the [releases page](../../releases/latest):
 Each installer is also on the release page as a `.zip`, for installing by hand: unzip and
 run `Install.cmd`.
 
-> **For Sailaway 1.39 or newer, and not for Steam betas.** Version 0.90.0 needs the 1.39 update
-> of 29 December 2026, and 0.89.1 and older stop working on it.
+> **For Sailaway 1.39 or newer, and not for Steam betas.** Versions 0.90.0 and later need the
+> 1.39 update of 29 December 2026, and 0.89.1 and older stop working on it.
 > If you have joined a beta (Steam → Properties → Betas), switch back to *None* before
 > installing.
 
